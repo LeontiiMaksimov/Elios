@@ -7,10 +7,10 @@ export function getProgramInstance(connection, wallet){
     if (!wallet?.publicKey) {
         throw new WalletNotConnectedError()
     }
-    const provider = new anchor.Provider(
+    const provider = new anchor.AnchorProvider(
         connection,
         wallet,
-        anchor.Provider.defaultOptions(),
+        anchor.AnchorProvider.defaultOptions(),
     )
     console.log('B')
 
